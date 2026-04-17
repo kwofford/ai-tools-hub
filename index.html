@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Tools Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ── LIST VIEW ─────────────────────────────────────────── -->
+  <div id="list-view">
+
+    <header class="site-header">
+      <div class="container">
+        <div class="site-header-inner">
+          <div>
+            <h1 class="site-title">AI Tools Hub</h1>
+            <p class="site-subtitle">A guide to the AI tools being rolled out for Capital One designers.</p>
+          </div>
+          <p class="tool-count" id="tool-count"></p>
+        </div>
+      </div>
+    </header>
+
+    <div class="container">
+
+      <nav class="filters" aria-label="Filter tools">
+        <div class="filter-row" id="category-filters">
+          <!-- Populated by app.js -->
+        </div>
+        <div class="filter-row filter-row-roles" id="role-filters">
+          <!-- Populated by app.js -->
+        </div>
+      </nav>
+
+      <div id="tools-list" role="list">
+        <!-- Populated by app.js -->
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ── DETAIL VIEW ───────────────────────────────────────── -->
+  <div id="detail-view" hidden>
+
+    <div class="detail-header">
+      <div class="container">
+        <button class="back-btn" id="back-btn">
+          <span class="back-arrow">←</span> All tools
+        </button>
+      </div>
+    </div>
+
+    <div class="container">
+      <div id="detail-content">
+        <!-- Populated by app.js -->
+      </div>
+    </div>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

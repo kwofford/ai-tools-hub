@@ -1,0 +1,209 @@
+[
+  {
+    "id": "glean",
+    "name": "Glean",
+    "vendor": "Glean",
+    "category": "productivity",
+    "status": "available",
+    "tagline": "Find past research, documents, and decisions across all your work tools — without knowing which one they're in.",
+    "description": "Glean connects to Slack, Google Drive, Confluence, Jira, and other tools your organization uses, then searches across all of them in a single query. For designers, the most valuable use is discovering what already exists before you duplicate effort — past research studies, workshop outputs, journey maps, stakeholder decisions. It also surfaces people, so when you find a relevant document, you can see who wrote it and reach them directly.",
+    "bestFor": [
+      "Discovering prior research before scoping a new project",
+      "Getting up to speed on an unfamiliar product area or team",
+      "Finding the person who last worked on something"
+    ],
+    "roles": ["UX/UI designer", "UX researcher", "Service designer", "UX strategist"],
+    "gettingStarted": "Before your next research project or design sprint, search the product area or feature name plus a word like 'research,' 'user testing,' or 'journey map.' Review what surfaces before you scope the work — you may find a study that changes your plan, or a team that already has relevant findings. Make this a habit before starting anything new.",
+    "useCases": [],
+    "resources": [],
+    "lastUpdated": "2026-04-16"
+  },
+  {
+    "id": "notebooklm",
+    "name": "NotebookLM",
+    "vendor": "Google",
+    "category": "research",
+    "status": "available",
+    "tagline": "Ask questions across a stack of research documents — it only uses what you upload, so answers stay grounded in your actual data.",
+    "description": "Upload interview transcripts, stakeholder reports, or secondary research, then ask questions across all of it at once. Unlike general AI tools, NotebookLM only draws from the documents you give it — so when it identifies a theme, you can ask for supporting quotes and trust they come from your real research. Most useful when you're processing more qualitative data than you can comfortably read, or when you need to pull evidence quickly for a presentation or handoff.",
+    "bestFor": [
+      "Synthesizing themes from interview transcripts without reading each one in full",
+      "Pulling evidence and direct quotes for research readouts",
+      "Making a long, dense strategy document navigable before a workshop"
+    ],
+    "roles": ["UX researcher", "Service designer", "UX strategist"],
+    "gettingStarted": "Gather transcripts from a recent research project — even 3 will show you how it works. Upload them, then ask: 'What are the 3–5 most common frustrations or pain points participants described?' Follow up with: 'Show me the clearest quotes for each one.' Those quotes can go straight into your synthesis deck without a second pass through the transcripts.",
+    "useCases": [],
+    "resources": [],
+    "lastUpdated": "2026-04-16"
+  },
+  {
+    "id": "workspace-studio",
+    "name": "Workspace Studio",
+    "vendor": "Google",
+    "category": "writing",
+    "status": "available",
+    "tagline": "Gemini AI inside Google Docs, Slides, and Gmail — useful for drafting and summarizing without leaving the tools you're already in.",
+    "description": "Workspace Studio puts Gemini into the Google tools where most design documentation already lives. In Docs you can draft a research plan or rewrite a section for a different audience; in Slides it can generate a first outline or add speaker notes; in Gmail it summarizes long threads so you can respond without reading 40 messages. The output nearly always needs editing — treat it as a first draft to react to, not a finished product.",
+    "bestFor": [
+      "Drafting research plans, briefs, and readouts from rough notes",
+      "Getting a slide outline before building out a full deck",
+      "Summarizing long stakeholder email threads before responding"
+    ],
+    "roles": ["UX/UI designer", "UX researcher", "Service designer", "UX strategist"],
+    "gettingStarted": "Open a Google Doc you're actively working on — a research plan, a design brief, anything in progress. Click the Gemini icon in the sidebar and ask it to write a first draft of an executive summary. Edit what comes back. The point isn't to use the output as-is; it's to have something concrete to react to instead of starting from a blank page.",
+    "useCases": [],
+    "resources": [],
+    "lastUpdated": "2026-04-16"
+  },
+  {
+    "id": "claude-code",
+    "name": "Claude Code",
+    "vendor": "Anthropic",
+    "category": "coding",
+    "status": "available",
+    "tagline": "An AI that writes and edits code from plain-language descriptions — this site was built with it.",
+    "description": "Claude Code runs in a terminal and lets you build things by describing what you want in plain English. For designers, it's most useful for building HTML and CSS prototypes you can actually share and click through, automating small repetitive tasks, or making sense of code that's been handed to you. You don't need to be an engineer, but you do need some comfort opening a terminal and navigating folders — it's not a GUI. If that feels like a stretch, start with Cursor instead.",
+    "bestFor": [
+      "Building clickable HTML/CSS prototypes without engineering support",
+      "Automating repetitive file or data tasks",
+      "Understanding or editing code handed to you by a developer"
+    ],
+    "roles": ["UX/UI designer", "Service designer"],
+    "gettingStarted": "Create a new folder on your computer. Open a terminal, navigate to that folder, and run 'claude'. Type: 'Build a simple two-screen mobile prototype for an onboarding flow. Screen one has a welcome message and a CTA button. Screen two shows three benefit cards.' Open the HTML file it creates in a browser, then ask it to change the design. Iteration is the whole workflow.",
+    "useCases": [],
+    "resources": [],
+    "lastUpdated": "2026-04-16"
+  },
+  {
+    "id": "claude-cowork",
+    "name": "Claude Cowork",
+    "vendor": "Anthropic",
+    "category": "writing",
+    "status": "available",
+    "tagline": "Capital One's internal Claude — a thinking partner for design work that can handle internal content.",
+    "description": "Claude Cowork is Capital One's internal deployment of Claude, which means you can paste in actual work — internal documents, research findings, stakeholder feedback — without worrying about data handling. It's most valuable as a thinking partner: critiquing your design rationale, challenging your research plan, helping you prepare for a difficult stakeholder conversation. It won't replace your judgment, but it's good at surfacing the gaps and questions you haven't answered yet.",
+    "bestFor": [
+      "Stress-testing design rationale before stakeholder reviews",
+      "Drafting and refining design artifacts using internal content",
+      "Preparing for difficult conversations by anticipating objections"
+    ],
+    "roles": ["UX/UI designer", "UX researcher", "Service designer", "UX strategist"],
+    "gettingStarted": "Take a design decision you're currently trying to defend — a recommendation in a brief, a research approach, a flow you've chosen. Paste it in and ask: 'What are the weakest parts of this argument? What would a skeptical product manager push back on?' Use the response to strengthen your rationale before the real conversation happens.",
+    "useCases": [],
+    "resources": [],
+    "lastUpdated": "2026-04-16"
+  },
+  {
+    "id": "google-ai-studio",
+    "name": "Google AI Studio",
+    "vendor": "Google",
+    "category": "coding",
+    "status": "available",
+    "tagline": "A browser-based tool for testing how AI actually behaves — useful before designing any feature that uses it.",
+    "description": "Google AI Studio lets you interact directly with Gemini models and test prompts without any engineering setup. For designers, the most valuable use is understanding how AI actually behaves before you spec a feature around it — what it handles well, where it breaks, how it responds to edge cases. It's more technical than most tools on this list, but if your team is shipping AI-powered features, hands-on testing here will make your design work more grounded.",
+    "bestFor": [
+      "Understanding AI behavior before designing features that rely on it",
+      "Prototyping a simple AI interaction to test with users or show to stakeholders",
+      "Evaluating whether a product concept is feasible before involving engineering"
+    ],
+    "roles": ["UX/UI designer", "UX researcher", "Service designer"],
+    "gettingStarted": "Think of an AI feature in a product you're currently working on — or one you use that often frustrates you. Open AI Studio, write a system prompt describing what the AI should do, then throw real edge cases at it: ambiguous inputs, off-topic requests, things a real user might actually type. Where does it break? What does it do that you didn't expect? Let that inform your design before engineering builds anything.",
+    "useCases": [],
+    "resources": [],
+    "lastUpdated": "2026-04-16"
+  },
+  {
+    "id": "google-antigravity",
+    "name": "Google Antigravity",
+    "vendor": "Google",
+    "category": "productivity",
+    "status": "pilot",
+    "tagline": "Currently in pilot — we're still learning how this applies to design work.",
+    "description": "Google Antigravity is in early pilot at Capital One. We don't yet have enough hands-on experience to describe how it fits into a design practice — this entry will be updated as that picture becomes clearer. If you're in the pilot group, your experience would help shape this.",
+    "bestFor": [
+      "To be updated as the pilot develops"
+    ],
+    "roles": ["UX/UI designer", "UX researcher", "Service designer", "UX strategist"],
+    "gettingStarted": "If you're in the pilot group, reach out to share what you've tried and what's been useful. That'll help us update this entry with something concrete.",
+    "useCases": [],
+    "resources": [],
+    "lastUpdated": "2026-04-16"
+  },
+  {
+    "id": "cursor",
+    "name": "Cursor",
+    "vendor": "Cursor",
+    "category": "coding",
+    "status": "available",
+    "tagline": "A visual code editor where you make changes by describing them — more approachable than a terminal if you're new to coding.",
+    "description": "Cursor is a code editor built on VS Code where AI is the primary way to work, not an add-on. You can see the file structure, the code, and a live preview all at once, and make changes by describing what you want in plain English. For designers building prototypes, it's more approachable than a terminal-based tool like Claude Code — you have more visual context and can work more iteratively. If you've never touched code before, this is the better starting point.",
+    "bestFor": [
+      "Building and iterating on HTML/CSS prototypes in a visual environment",
+      "Making specific changes to existing code without needing to understand all of it",
+      "Getting started with code-based prototyping for the first time"
+    ],
+    "roles": ["UX/UI designer", "Service designer"],
+    "gettingStarted": "Download Cursor and open an HTML file — one you've made before, or any simple example from the web. Press Cmd+K (Mac) or Ctrl+K (Windows) to open the AI prompt directly in the editor. Describe a change: 'make the background white and increase the font size' or 'add a two-column section below this one.' Accept it, then ask for the next change. You don't need to understand the code to make progress.",
+    "useCases": [],
+    "resources": [],
+    "lastUpdated": "2026-04-16"
+  },
+  {
+    "id": "slack-ai",
+    "name": "Slack AI",
+    "vendor": "Slack",
+    "category": "productivity",
+    "status": "available",
+    "tagline": "Catch up on channels and threads without reading every message.",
+    "description": "Slack AI does two things: channel and thread summaries, and better search. The summaries are most useful when you've been away from a project or are onboarding to a new team — you get a digest of what happened without scrolling through everything. The improved search understands natural language, which makes it meaningfully easier to surface past discussions and the reasoning behind decisions. It's a narrow tool, but those two things are genuinely useful several times a week.",
+    "bestFor": [
+      "Getting back up to speed after time away from a project",
+      "Reconstructing why a decision was made, not just what was decided",
+      "Staying across many channels without reading everything"
+    ],
+    "roles": ["UX/UI designer", "UX researcher", "Service designer", "UX strategist"],
+    "gettingStarted": "Open a project channel you've been neglecting, or one where a lot happened while you were out. Use the AI summary in the channel header to see what you missed. Then try searching for something like 'why did we decide to change X' — the natural-language search is noticeably better than standard Slack at finding context, not just keywords.",
+    "useCases": [],
+    "resources": [],
+    "lastUpdated": "2026-04-16"
+  },
+  {
+    "id": "snowflake-cortex",
+    "name": "Snowflake Cortex",
+    "vendor": "Snowflake",
+    "category": "data",
+    "status": "pilot",
+    "tagline": "Ask data questions in plain language inside Snowflake — most relevant if you regularly need quantitative data to support design decisions.",
+    "description": "Snowflake Cortex adds AI features to the Snowflake data platform Capital One uses for analytics. For designers, the most useful entry point is Cortex Analyst, which lets you ask data questions in plain language rather than SQL — useful if you regularly need behavioral data, NPS, or funnel metrics but don't want to wait in an analyst's queue for every query. Getting set up requires some help from a data analyst, but once it's configured it's accessible without technical knowledge.",
+    "bestFor": [
+      "Getting quantitative data without waiting on an analyst for every request",
+      "Exploring behavioral data to shape a research hypothesis",
+      "Connecting quantitative patterns to qualitative research in service design work"
+    ],
+    "roles": ["UX researcher", "UX strategist"],
+    "gettingStarted": "Ask your data analyst to help you configure a Cortex Analyst space for your product area — the setup requires their involvement, but you only need to do it once. Once it's ready, try asking a question you'd normally send to an analyst: be specific about the metric, time range, and segment. Treat early results as approximate until you've calibrated what it does well.",
+    "useCases": [],
+    "resources": [],
+    "lastUpdated": "2026-04-16"
+  },
+  {
+    "id": "databricks-genie",
+    "name": "Databricks Genie",
+    "vendor": "Databricks",
+    "category": "data",
+    "status": "pilot",
+    "tagline": "Have a conversation with your data inside Databricks — describe what you want to know and it writes the query.",
+    "description": "Databricks Genie is a conversational interface in Databricks that translates plain-language questions into data queries. You describe what you want — 'show me drop-off by step in the onboarding flow this quarter' — and Genie returns the results without any SQL. Currently in pilot at Capital One, it works best when the underlying data is well-labeled and organized. Most useful for designers who want to explore data independently between formal analytics requests, rather than waiting for a scheduled pull.",
+    "bestFor": [
+      "Getting quick quantitative data to frame or pressure-test a research question",
+      "Exploring data independently between formal analytics requests",
+      "Pairing behavioral data with qualitative findings in service design work"
+    ],
+    "roles": ["UX researcher", "UX strategist", "Service designer"],
+    "gettingStarted": "If you're in the pilot group, find the Genie space your team has set up in Databricks. Start with a question you'd normally send to an analyst — be specific about the metric, time range, and product area. Ask follow-up questions to narrow it down. Treat early results as a starting point to discuss with an analyst, not a final answer you'd present independently.",
+    "useCases": [],
+    "resources": [],
+    "lastUpdated": "2026-04-16"
+  }
+]
