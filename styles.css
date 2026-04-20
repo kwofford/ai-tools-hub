@@ -17,7 +17,7 @@
   /* Status */
   --color-available: #166534;
   --color-pilot: #92400e;
-  --color-coming-soon: #6e6e6e;
+  --color-unavailable: #6e6e6e;
 
   /* Category accent colors — used as small text labels only */
   --color-cat-research:     #1e40af;
@@ -279,7 +279,7 @@ button { font-family: var(--font); cursor: pointer; border: none; background: no
 }
 .dot-available   { background: var(--color-available); }
 .dot-pilot       { background: var(--color-pilot); }
-.dot-coming-soon { background: var(--color-coming-soon); }
+.dot-unavailable { background: var(--color-unavailable); }
 
 /* Empty state */
 .empty-state {

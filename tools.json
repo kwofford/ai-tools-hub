@@ -4,16 +4,16 @@
     "name": "Glean",
     "vendor": "Glean",
     "category": "productivity",
-    "status": "available",
+    "status": "unavailable",
     "tagline": "Find past research, documents, and decisions across all your work tools — without knowing which one they're in.",
-    "description": "Glean connects to Slack, Google Drive, Confluence, Jira, and other tools your organization uses, then searches across all of them in a single query. For designers, the most valuable use is discovering what already exists before you duplicate effort — past research studies, workshop outputs, journey maps, stakeholder decisions. It also surfaces people, so when you find a relevant document, you can see who wrote it and reach them directly.",
+    "description": "Glean connects to Slack, Google Drive, Confluence, Jira, and other tools your organization uses (OnePlace and Atlas, eventually??), then searches across all of them in a single query. For designers, the most valuable use is discovering what already exists before you duplicate effort — past research studies, workshop outputs, journey maps, stakeholder decisions. It also surfaces people, so when you find a relevant document, you can see who wrote it and reach them directly.",
     "bestFor": [
       "Discovering prior research before scoping a new project",
       "Getting up to speed on an unfamiliar product area or team",
       "Finding the person who last worked on something"
     ],
     "roles": ["UX/UI designer", "UX researcher", "Service designer", "UX strategist"],
-    "gettingStarted": "Before your next research project or design sprint, search the product area or feature name plus a word like 'research,' 'user testing,' or 'journey map.' Review what surfaces before you scope the work — you may find a study that changes your plan, or a team that already has relevant findings. Make this a habit before starting anything new.",
+    "gettingStarted": "Glean is enterprise software with no personal free tier, so there's no straightforward way to try it on your own. The most useful thing you can do right now is notice where your current search habits break down — when you search Slack separately from Drive separately from Confluence and still can't find what you need. Naming that frustration concretely will help you evaluate Glean clearly when access becomes available, and makes a stronger case for prioritizing the rollout.",
     "useCases": [],
     "resources": [],
     "lastUpdated": "2026-04-16"
@@ -23,7 +23,7 @@
     "name": "NotebookLM",
     "vendor": "Google",
     "category": "research",
-    "status": "available",
+    "status": "unavailable",
     "tagline": "Ask questions across a stack of research documents — it only uses what you upload, so answers stay grounded in your actual data.",
     "description": "Upload interview transcripts, stakeholder reports, or secondary research, then ask questions across all of it at once. Unlike general AI tools, NotebookLM only draws from the documents you give it — so when it identifies a theme, you can ask for supporting quotes and trust they come from your real research. Most useful when you're processing more qualitative data than you can comfortably read, or when you need to pull evidence quickly for a presentation or handoff.",
     "bestFor": [
@@ -32,7 +32,7 @@
       "Making a long, dense strategy document navigable before a workshop"
     ],
     "roles": ["UX researcher", "Service designer", "UX strategist"],
-    "gettingStarted": "Gather transcripts from a recent research project — even 3 will show you how it works. Upload them, then ask: 'What are the 3–5 most common frustrations or pain points participants described?' Follow up with: 'Show me the clearest quotes for each one.' Those quotes can go straight into your synthesis deck without a second pass through the transcripts.",
+    "gettingStarted": "Go to notebooklm.google.com and sign in with a personal Google account — it's free. To get a feel for it before using it for work, try it with something you're genuinely curious about: a long article or report you've been meaning to read, a book chapter, anything substantial. Upload it and have a conversation with it — ask questions, ask for summaries, ask it to pull specific ideas. Once that interaction feels natural, you'll know exactly how to apply it to research transcripts.",
     "useCases": [],
     "resources": [],
     "lastUpdated": "2026-04-16"
@@ -61,7 +61,7 @@
     "name": "Claude Code",
     "vendor": "Anthropic",
     "category": "coding",
-    "status": "available",
+    "status": "unavailable",
     "tagline": "An AI that writes and edits code from plain-language descriptions — this site was built with it.",
     "description": "Claude Code runs in a terminal and lets you build things by describing what you want in plain English. For designers, it's most useful for building HTML and CSS prototypes you can actually share and click through, automating small repetitive tasks, or making sense of code that's been handed to you. You don't need to be an engineer, but you do need some comfort opening a terminal and navigating folders — it's not a GUI. If that feels like a stretch, start with Cursor instead.",
     "bestFor": [
@@ -70,7 +70,7 @@
       "Understanding or editing code handed to you by a developer"
     ],
     "roles": ["UX/UI designer", "Service designer"],
-    "gettingStarted": "Create a new folder on your computer. Open a terminal, navigate to that folder, and run 'claude'. Type: 'Build a simple two-screen mobile prototype for an onboarding flow. Screen one has a welcome message and a CTA button. Screen two shows three benefit cards.' Open the HTML file it creates in a browser, then ask it to change the design. Iteration is the whole workflow.",
+    "gettingStarted": "Create a personal Anthropic account at claude.ai — there's a free tier for the chat interface, and Claude Code itself requires a paid plan (currently $20/month). If you want to try it before committing, install it via npm (instructions at docs.anthropic.com) and build something with zero stakes: a personal project page, a simple tool for a hobby, anything. The goal is to practice the describe-review-iterate loop until it feels natural, not to ship something.",
     "useCases": [],
     "resources": [],
     "lastUpdated": "2026-04-16"
@@ -80,7 +80,7 @@
     "name": "Claude Cowork",
     "vendor": "Anthropic",
     "category": "writing",
-    "status": "available",
+    "status": "unavailable",
     "tagline": "Capital One's internal Claude — a thinking partner for design work that can handle internal content.",
     "description": "Claude Cowork is Capital One's internal deployment of Claude, which means you can paste in actual work — internal documents, research findings, stakeholder feedback — without worrying about data handling. It's most valuable as a thinking partner: critiquing your design rationale, challenging your research plan, helping you prepare for a difficult stakeholder conversation. It won't replace your judgment, but it's good at surfacing the gaps and questions you haven't answered yet.",
     "bestFor": [
@@ -89,7 +89,7 @@
       "Preparing for difficult conversations by anticipating objections"
     ],
     "roles": ["UX/UI designer", "UX researcher", "Service designer", "UX strategist"],
-    "gettingStarted": "Take a design decision you're currently trying to defend — a recommendation in a brief, a research approach, a flow you've chosen. Paste it in and ask: 'What are the weakest parts of this argument? What would a skeptical product manager push back on?' Use the response to strengthen your rationale before the real conversation happens.",
+    "gettingStarted": "Claude Cowork isn't available yet, but the same model is accessible at claude.ai — sign up for a free account. To build the habit before you have access to the work version, try using it as a thinking partner on something outside of work: a personal project, a career decision, a community initiative you're involved in. Practice the prompt that'll matter most at work: paste in your thinking and ask 'What's weak about this argument? What am I not seeing?' Developing that instinct outside of work means you'll use it more naturally when it counts.",
     "useCases": [],
     "resources": [],
     "lastUpdated": "2026-04-16"
@@ -99,7 +99,7 @@
     "name": "Google AI Studio",
     "vendor": "Google",
     "category": "coding",
-    "status": "available",
+    "status": "unavailable",
     "tagline": "A browser-based tool for testing how AI actually behaves — useful before designing any feature that uses it.",
     "description": "Google AI Studio lets you interact directly with Gemini models and test prompts without any engineering setup. For designers, the most valuable use is understanding how AI actually behaves before you spec a feature around it — what it handles well, where it breaks, how it responds to edge cases. It's more technical than most tools on this list, but if your team is shipping AI-powered features, hands-on testing here will make your design work more grounded.",
     "bestFor": [
@@ -108,7 +108,7 @@
       "Evaluating whether a product concept is feasible before involving engineering"
     ],
     "roles": ["UX/UI designer", "UX researcher", "Service designer"],
-    "gettingStarted": "Think of an AI feature in a product you're currently working on — or one you use that often frustrates you. Open AI Studio, write a system prompt describing what the AI should do, then throw real edge cases at it: ambiguous inputs, off-topic requests, things a real user might actually type. Where does it break? What does it do that you didn't expect? Let that inform your design before engineering builds anything.",
+    "gettingStarted": "Go to aistudio.google.com and sign in with a personal Google account — it's free, no setup required. Try designing an AI assistant for something outside of work first: something that helps you give structured feedback on a document, or a tool that summarizes articles in a format you actually want. Testing in low-stakes territory builds intuition for how prompts work and where AI reliably breaks down — intuition that transfers directly to designing AI features at work.",
     "useCases": [],
     "resources": [],
     "lastUpdated": "2026-04-16"
@@ -118,7 +118,7 @@
     "name": "Google Antigravity",
     "vendor": "Google",
     "category": "productivity",
-    "status": "pilot",
+    "status": "unavailable",
     "tagline": "Currently in pilot — we're still learning how this applies to design work.",
     "description": "Google Antigravity is in early pilot at Capital One. We don't yet have enough hands-on experience to describe how it fits into a design practice — this entry will be updated as that picture becomes clearer. If you're in the pilot group, your experience would help shape this.",
     "bestFor": [
@@ -144,7 +144,7 @@
       "Getting started with code-based prototyping for the first time"
     ],
     "roles": ["UX/UI designer", "Service designer"],
-    "gettingStarted": "Download Cursor and open an HTML file — one you've made before, or any simple example from the web. Press Cmd+K (Mac) or Ctrl+K (Windows) to open the AI prompt directly in the editor. Describe a change: 'make the background white and increase the font size' or 'add a two-column section below this one.' Accept it, then ask for the next change. You don't need to understand the code to make progress.",
+    "gettingStarted": "Download Cursor for free at cursor.com and build something personal — a simple page for a side project, a reading list, a recipe you want to share. Open an HTML file or start from scratch, press Cmd+K (Mac) or Ctrl+K (Windows), and describe what you want to change or add. The goal isn't the thing you build — it's getting comfortable with the describe-review-adjust loop so it's second nature when you use it for a real prototype.",
     "useCases": [],
     "resources": [],
     "lastUpdated": "2026-04-16"
@@ -163,7 +163,7 @@
       "Staying across many channels without reading everything"
     ],
     "roles": ["UX/UI designer", "UX researcher", "Service designer", "UX strategist"],
-    "gettingStarted": "Open a project channel you've been neglecting, or one where a lot happened while you were out. Use the AI summary in the channel header to see what you missed. Then try searching for something like 'why did we decide to change X' — the natural-language search is noticeably better than standard Slack at finding context, not just keywords.",
+    "gettingStarted": "Slack AI requires a paid workspace with the add-on enabled, so there's no easy personal trial. If you're part of any community or professional Slack that might have it, check for a summary button in active channels. Otherwise, the most useful thing to do right now is pay attention to where Slack currently costs you time — how you catch up after being away, how you search for past decisions — so you have a clear baseline when it becomes available.",
     "useCases": [],
     "resources": [],
     "lastUpdated": "2026-04-16"
@@ -182,7 +182,7 @@
       "Connecting quantitative patterns to qualitative research in service design work"
     ],
     "roles": ["UX researcher", "UX strategist"],
-    "gettingStarted": "Ask your data analyst to help you configure a Cortex Analyst space for your product area — the setup requires their involvement, but you only need to do it once. Once it's ready, try asking a question you'd normally send to an analyst: be specific about the metric, time range, and segment. Treat early results as approximate until you've calibrated what it does well.",
+    "gettingStarted": "Snowflake offers a 30-day free trial at snowflake.com, but the setup overhead to reach Cortex features is significant — it's probably not worth it for casual exploration. A more practical starting point: talk to your data analyst contact about what Cortex can and can't do with your team's actual data. Understanding the constraints before you have access will help you ask better questions when you do.",
     "useCases": [],
     "resources": [],
     "lastUpdated": "2026-04-16"
@@ -201,7 +201,7 @@
       "Pairing behavioral data with qualitative findings in service design work"
     ],
     "roles": ["UX researcher", "UX strategist", "Service designer"],
-    "gettingStarted": "If you're in the pilot group, find the Genie space your team has set up in Databricks. Start with a question you'd normally send to an analyst — be specific about the metric, time range, and product area. Ask follow-up questions to narrow it down. Treat early results as a starting point to discuss with an analyst, not a final answer you'd present independently.",
+    "gettingStarted": "Databricks has a free community edition at community.cloud.databricks.com, but getting Genie configured requires significant setup — it's not a quick personal trial. If data work is a regular part of your practice, the more productive move is to connect with your analytics team now about what a Genie space for your product area would need to look like, and what data would actually be queryable. Shaping that conversation early means you'll have something useful when the pilot expands.",
     "useCases": [],
     "resources": [],
     "lastUpdated": "2026-04-16"

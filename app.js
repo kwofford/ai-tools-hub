@@ -9,7 +9,7 @@
 const STATUS_LABELS = {
   'available':   'Available',
   'pilot':       'In Pilot',
-  'coming-soon': 'Coming Soon'
+  'unavailable': 'Not yet available'
 };
 
 const CATEGORY_LABELS = {
